@@ -4,3 +4,12 @@ body[data-md-page="index"]
 a[href="."] {
     display: none !important;
 }
+
+/* Reduce the size of previous/next page footer navigation text */
+.md-footer__direction {
+    font-size: 0.55rem;
+}
+
+.md-footer__title {
+    font-size: 0.65rem;
+}
